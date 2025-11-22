@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport">
+        <meta charset="utf-8">
+        <title>svg star</title>
+        <style>
+            svg{
+                border: 2px solid yellow;
+                width: 500px;
+                height: 500px;
+            }
+            .animation1
+            {
+                animation: anim 2s linear infinite;
+            }
+            @keyframes anim{
+                50%{
+                    stroke: black;stroke-width: 6;fill: yellow;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <h1>svg star element</h1>
+        <svg viewBox="0 0 200 200">
+            <polygon class="animation1"points="100,10 40,180 190,60 10,60 160,180"stroke="black"stroke-width=""fill="green"></polygon>
+        </svg>
+    </body>
+</html>

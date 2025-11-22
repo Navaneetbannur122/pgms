@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <body>
+            <h1>html5 canvas</h1>
+            <h2>beziercurveTo()method</h2>
+            <canvas id="mycanvas"width="500px"height="500px"style="border:2px solid yellow"></canvas>
+            <script>
+                const c=document.getElementById("mycanvas");
+                const ctx=c.getContext("2d");
+                ctx.beginPath();
+                ctx.moveTo(20,20);
+                ctx.bezierCurveTo(20,100,200,100,200,20);
+                ctx.stroke();
+            </script>
+        </body>
+    </head>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <h1>html5 canvas</h1>
+        <h2>the stroketext()method</h2>
+        <canvas id="mycanvas"width="200px"height="500px"style="border:2px solid yellow"></canvas>
+        <script>
+            const c=document.getElementById("mycanvas");
+            const ctx=c.getContext("2d");
+            ctx.font="20px Georgia";
+            ctx.strokeText("hello world",20,90);
+            var gradient=ctx.createLinearGradient(0,0,c.width,0);
+            gradient.addColorStop("0.2","red");
+            gradient.addColorStop("0.6","blue");
+            gradient.addColorStop("1.0","green");
+            ctx.strokeStyle=gradient;
+            ctx.strokeText("big smile!",20,140);
+        </script>
+    </head>
+</html>

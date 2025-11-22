@@ -1,0 +1,6 @@
+a<-c(2,4,6,8,-8)
+b<-c(2,-5,-8,2,5,4)
+result_a<-ifelse(a>0,"positive","non_positive")
+print(result_a)
+result_b<-ifelse(b>0,"positive","non_positive")
+print(result_b)

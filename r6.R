@@ -1,0 +1,11 @@
+values<-c(4,5,6,7,8,9,10,11)
+group<-c("a","b","c","a","a","a","b","c")
+mean_values_tapply<-tapply(values,group,mean)
+print(mean_values_tapply)
+list_values<-list(
+  A=c(4,5,6),
+  B=c(6,7),
+  C=c(8,9,10)
+)
+mean_values_sapply<-sapply(list_values,mean)
+print(mean_values_sapply)

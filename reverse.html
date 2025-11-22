@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div{
+                width: 100px;
+                height: 100px;
+                background-color: red;
+                animation: anim 2s linear infinite;
+                position: relative;
+            animation-direction: reverse;
+            }
+            @keyframes anim
+            {
+                0%,100%{top: 0px;left: 0px;background-color: red;}
+                25%{top: 200px;left: 0px;background-color: yellow;}
+                50%{top: 200px;left: 200px;background-color: green;}
+                75%{top: 0px;left: 200px;background-color: blue;}           
+             }
+
+        </style>
+    </head>
+    <body>
+        <h1> animation in reverse direction</h1>
+        <div></div>
+    </body>
+</html>

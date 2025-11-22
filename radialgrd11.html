@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #test{
+                width: 100px;
+                height: 100px;
+                margin: 0px auto;
+            }
+
+        </style>
+    </head>
+    <body id="test">
+        <canvas id="mycanvas"width="600px"height="600px"></canvas>
+            <script text="text/javascript">
+                var canvas=document.getElementById("mycanvas");
+                var ctx=canvas.getContext("2d");
+                var lineargrd=ctx.createLinearGradient(0,0,0,190);
+                lineargrd.addColorStop("0.1","red");
+                lineargrd.addColorStop("0.6","blue");
+                lineargrd.addColorStop("1.0","green");
+                ctx.fillStyle=lineargrd;
+                ctx.fillRect(25,25,500,200);
+                var radialgrd=ctx.createRadialGradient(100,80,30,120,100,5);
+                radialgrd.addColorStop("0.1","white");
+                radialgrd.addColorStop("0.6","pink");
+                radialgrd.addColorStop("1.0","gray");
+                ctx.beginPath();
+                ctx.fillStyle=radialgrd;
+                ctx.arc(100,80,30,0,Math.PI*2);
+                ctx.fill();
+            </script>
+        
+    </body>
+</html>
